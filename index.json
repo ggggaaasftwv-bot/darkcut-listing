@@ -1,0 +1,41 @@
+{
+  "name": "DARKCUT by DARKX",
+  "id": "com.darkx.darkcut.listing",
+  "url": "https://ggggaaasftwv-bot.github.io/darkcut-listing/index.json",
+  "author": {
+    "name": "DARKX",
+    "email": "ggggaaasftwv-bot@users.noreply.github.com",
+    "url": "https://github.com/ggggaaasftwv-bot"
+  },
+  "description": "قائمة حزم DARKX الرسمية: دارك كَت، أداة عربية لتخفيف وزن أفاتار Quest. / Official DARKX package listing: DARKCUT, Arabic-first Quest avatar optimizer.",
+  "packages": {
+    "com.darkx.darkcut": {
+      "versions": {
+        "0.4.1": {
+          "author": {
+            "name": "DARKX",
+            "email": "ggggaaasftwv-bot@users.noreply.github.com",
+            "url": "https://github.com/ggggaaasftwv-bot"
+          },
+          "changelogUrl": "https://github.com/ggggaaasftwv-bot/DARKCUT/releases/tag/V0.4.1",
+          "description": "أداة عربية أولًا لتخفيف وزن أفاتار Quest / Android تلقائيًا: قص التكستشرات بضغط ASTC وتنظيف مفاتيح الأنيميشن المكررة مع نسخة احتياطية وفحص قبل/بعد. الشكل يبقى، الثقل يروح. / Arabic-first avatar optimizer for Quest / Android: texture cutting with ASTC compression and duplicate animation key cleanup, with backup and before/after audit. The look stays, the weight goes.",
+          "displayName": "DARKCUT by DARKX",
+          "keywords": [
+            "vrchat",
+            "avatar",
+            "quest",
+            "optimizer",
+            "arabic",
+            "darkcut"
+          ],
+          "name": "com.darkx.darkcut",
+          "unity": "2022.3",
+          "url": "https://github.com/ggggaaasftwv-bot/DARKCUT/releases/download/V0.4.1/com.darkx.darkcut-0.4.1.zip",
+          "version": "0.4.1",
+          "vpmDependencies": {},
+          "zipSHA256": "6bae5d2ae8f56e0072adfa95840334d79d9a165065fd40ea98704b8b735c2cf1"
+        }
+      }
+    }
+  }
+}
