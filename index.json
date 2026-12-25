@@ -161,6 +161,58 @@
           "zipSHA256": "442e26785e96a6596238b6551c74b68a1c2ba1401470eb2ed7fcf0c9937adf37",
           "repo": "https://ggggaaasftwv-bot.github.io/darkcut-listing/index.json",
           "dependencies": {}
+        },
+        "2.1.4": {
+          "author": {
+            "name": "DARKX",
+            "email": "ggggaaasftwv-bot@users.noreply.github.com",
+            "url": "https://github.com/ggggaaasftwv-bot"
+          },
+          "changelogUrl": "https://github.com/ggggaaasftwv-bot/DARKCUT/releases/tag/V2.1.4",
+          "description": "صندوق دارك: كل أدوات الأفاتار في واحد كومبوننت على الأفاتار ونافذة متزامنة، دارك كَت ودارك سكان ودارك إرور و27 قسم فحص، عربي أولًا. / DARKBOX: all avatar tools in one, as a component on the avatar synced with its window, DARKCUT + DARKSCAN + DARKERR + 27 audit sections, Arabic first.",
+          "displayName": "DARKBOX by DARKX",
+          "keywords": [
+            "vrchat",
+            "avatar",
+            "quest",
+            "optimizer",
+            "arabic",
+            "darkcut"
+          ],
+          "name": "com.darkx.darkcut",
+          "unity": "2022.3",
+          "url": "https://github.com/ggggaaasftwv-bot/DARKCUT/releases/download/V2.1.4/com.darkx.darkcut-2.1.4.zip",
+          "version": "2.1.4",
+          "vpmDependencies": {},
+          "zipSHA256": "1cec95714b6b6536ed295024b62f7cb71b4f8df985eb37acfac769de86ba3ee0",
+          "repo": "https://ggggaaasftwv-bot.github.io/darkcut-listing/index.json",
+          "dependencies": {}
+        },
+        "2.1.5": {
+          "author": {
+            "name": "DARKX",
+            "email": "ggggaaasftwv-bot@users.noreply.github.com",
+            "url": "https://github.com/ggggaaasftwv-bot"
+          },
+          "changelogUrl": "https://github.com/ggggaaasftwv-bot/DARKCUT/releases/tag/V2.1.5",
+          "description": "صندوق دارك: كل أدوات الأفاتار في واحد كومبوننت على الأفاتار ونافذة متزامنة، دارك كَت ودارك سكان ودارك إرور و27 قسم فحص، عربي أولًا. / DARKBOX: all avatar tools in one, as a component on the avatar synced with its window, DARKCUT + DARKSCAN + DARKERR + 27 audit sections, Arabic first.",
+          "displayName": "DARKBOX by DARKX",
+          "keywords": [
+            "vrchat",
+            "avatar",
+            "quest",
+            "optimizer",
+            "arabic",
+            "darkcut"
+          ],
+          "name": "com.darkx.darkcut",
+          "unity": "2022.3",
+          "url": "https://github.com/ggggaaasftwv-bot/DARKCUT/releases/download/V2.1.5/com.darkx.darkcut-2.1.5.zip",
+          "version": "2.1.5",
+          "vpmDependencies": {},
+          "zipSHA256": "f836768a2e00339c71c296b59ee9b3dcbbff905f2e98666c751fb3594649d894",
+          "repo": "https://ggggaaasftwv-bot.github.io/darkcut-listing/index.json",
+          "dependencies": {}
         }
       }
     }
